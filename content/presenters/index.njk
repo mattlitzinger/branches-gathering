@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
+title: 2027 Presenters
 ---
-<h1>2026 Presenters</h1>
+<h1>2027 Presenters</h1>
 
 <div class="presenters-grid">
 
@@ -10,7 +11,7 @@ layout: layouts/base.njk
       <img src="{{ item.avatar_url }}" alt="{{ item.first_name }} {{ item.last_name }} headshot" width="100" />
       <div>
         <h3 class="mb-0">{{ item.first_name }} {{ item.last_name }}</h3>
-        <p class="mt-2 mb-2"><em>{{ item.title }}</em></p>
+        <p class="mt-2 mb-2"><em>{% if item.keynote %}Keynote Speaker{% else %}{{ item.title }}{% endif %}</em></p>
         {% if item.website_url %}
           <p class="mt-2 mb-2"><a href="{{ item.website_url }}" target="_blank">{{ item.first_name }}'s Website</a></p>
         {% endif %}
